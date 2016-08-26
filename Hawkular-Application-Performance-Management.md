@@ -1,5 +1,3 @@
-# Welcome to the Hawkular Application Performance Management!
-
 Hawkular APM offers:
 * Distributed Tracing (e.g. for microservices)
   * JVM by non-intrusive javaagent based approach
