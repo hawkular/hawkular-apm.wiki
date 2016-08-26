@@ -1,10 +1,10 @@
 ## What it can do?
 * Distributed Tracing (e.g. for microservices)
 * Application Performance Management
-* Instrumentation 
-  * JVM using non-intrusive javaagent based approach
-  * Polyglot using [Zipkin](http://zipkin.io/pages/existing_instrumentations.html) client libraries 
 * Business Transaction Management (currently only using JVM javaagent based approach)
+All achieved by instrumentation the applications using:
+* JVM using non-intrusive javaagent based approach
+* Polyglot using [Zipkin](http://zipkin.io/pages/existing_instrumentations.html) client libraries 
 
 ## Documentation
 * [Hawkular-APM](https://hawkular.gitbooks.io/hawkular-apm-user-guide/content/)
