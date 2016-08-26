@@ -1,18 +1,18 @@
-Hawkular APM offers:
+## What it can do?
 * Distributed Tracing (e.g. for microservices)
   * JVM by non-intrusive javaagent based approach
   * Polyglot using [Zipkin](http://zipkin.io/pages/existing_instrumentations.html) client libraries 
 * Business Transaction Management
 
-### Documentation
+## Documentation
 * [Hawkular-APM](https://hawkular.gitbooks.io/hawkular-apm-user-guide/content/)
 * [Hawkular Project](http://www.hawkular.org/)
 * [@hawkular\_org](https://twitter.com/hawkular_org)
 
-### Demos
+## Demos
  * [Integration of Zipkin client with Hawkular APM server](https://www.youtube.com/watch?v=x7H2YJi2v1o)
  * [Distributed Tracing and Business Transactions](http://www.hawkular.org/blog/2016/05/26/hawkular-btm-booker-demo.html)
 
-### Contacts
+## Contacts
  * IRC: [irc://irc.freenode.net/#hawkular](irc://irc.freenode.net/#hawkular). [Web interface](http://webchat.freenode.net/?channels=hawkular).
  * Mailing List: [Subscribe](https://lists.jboss.org/mailman/listinfo/hawkular-dev), [Archive](https://lists.jboss.org/pipermail/hawkular-dev/)
