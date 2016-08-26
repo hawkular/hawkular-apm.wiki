@@ -1,10 +1,9 @@
 ## What it can do?
+Applications can be instrumented, using a non-intrusive Java agent approach for JVM based applications, or through zipkin client libraries (if polyglot environment), to provide:
 * Distributed Tracing (e.g. for microservices)
 * Application Performance Management
 * Business Transaction Management (currently only using JVM javaagent based approach)
-All achieved by instrumentation the applications using:
-* JVM using non-intrusive javaagent based approach
-* Polyglot using [Zipkin](http://zipkin.io/pages/existing_instrumentations.html) client libraries 
+
 
 ## Documentation
 * [Hawkular-APM](https://hawkular.gitbooks.io/hawkular-apm-user-guide/content/)
