@@ -11,6 +11,8 @@ Applications can be instrumented, using a non-intrusive Java agent approach for 
 * [@hawkular\_org](https://twitter.com/hawkular_org)
 
 ## Demos
+ * [Hawkular APM Distributed Tracing of Polyglot Application using Zipkin Instrumentations](http://www.hawkular.org/blog/2016/10/14/hawkular-apm-polyglot-zipkin.html)
+ * [Hawkular APM supports OpenTracing and Alerts](http://www.hawkular.org/blog/2016/10/17/hawkular-apm-opentracing-and-alerts.html)
  * [Integration of Zipkin client with Hawkular APM server](https://www.youtube.com/watch?v=x7H2YJi2v1o)
  * [Distributed Tracing and Business Transactions](http://www.hawkular.org/blog/2016/05/26/hawkular-btm-booker-demo.html)
 
